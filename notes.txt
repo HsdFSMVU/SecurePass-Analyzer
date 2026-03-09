@@ -1,0 +1,8 @@
+MY STUDY NOTES - PASSWORD ANALYZER PROJECT
+
+1. UI Development: Used 'Tkinter' library to create a window and buttons.
+2. Algorithm Logic:
+   - Used 'len()' function to verify the password length.
+   - Implemented a 'for loop' to scan each character for security patterns.
+   - Used 'isupper()' method to find uppercase letters.
+3. Security Goal: Protecting user accounts against basic brute-force attacks by encouraging complex passwords.
